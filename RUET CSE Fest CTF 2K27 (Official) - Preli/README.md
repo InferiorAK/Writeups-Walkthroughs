@@ -1,20 +1,19 @@
-# RUET CSE Fest CTF 2K27 - Preli Writeups
-
 <div align="center">
 
-<img src="fest-logo.svg" alt="RUET CSE Fest 2K27 Logo" width="200">
+<img src="fest-logo.svg" alt="RUET CSE Fest 2K27 Logo" width="140">
 
-# RUET CSE Fest CTF 2K27 - Preli Writeups
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:012a5e,50:014aa3,100:2fb4e4&height=170&section=header&text=RUET%20CSE%20Fest%20CTF%202K27&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Official%20Writeups%20-%20Preliminary%20Round&descAlignY=62&descSize=16" alt="RUET CSE Fest CTF 2K27 - Preli" />
 
-[![Stars](https://img.shields.io/github/stars/InferiorAK/Rater-Prohori?style=flat-square&logo=github)](https://github.com/InferiorAK/Writeups-Walkthroughs)
-[![Forks](https://img.shields.io/github/forks/InferiorAK/Rater-Prohori?style=flat-square&logo=github)](https://github.com/InferiorAK/Writeups-Walkthroughs)
-[![Visitors](https://visitor-badge.laobi.icu/badge?page_id=InferiorAK.Rater-Prohori)](https://github.com/InferiorAK/Writeups-Walkthroughs/RUET%20CSE%20Fest%20CTF%202K27%20-%20Preli%20Writeups)
+[![Stars](https://img.shields.io/github/stars/InferiorAK/Writeups-Walkthroughs?style=for-the-badge&logo=github&label=Stars&color=014aa3)](https://github.com/InferiorAK/Writeups-Walkthroughs)
+[![Forks](https://img.shields.io/github/forks/InferiorAK/Writeups-Walkthroughs?style=for-the-badge&logo=github&label=Forks&color=014aa3)](https://github.com/InferiorAK/Writeups-Walkthroughs)
+[![Updated](https://img.shields.io/github/last-commit/InferiorAK/Writeups-Walkthroughs?style=for-the-badge&logo=git&label=Updated&color=014aa3)](https://github.com/InferiorAK/Writeups-Walkthroughs)
+[![Visitors](https://api.visitorbadge.io/api/visitors?path=InferiorAK%2FWriteups-Walkthroughs%2FRUET-CSE-Fest-CTF-2K27-Preli&label=Visitors&labelColor=014aa3&countColor=014aa3&style=for-the-badge)](https://github.com/InferiorAK/Writeups-Walkthroughs/tree/main/RUET%20CSE%20Fest%20CTF%202K27%20%28Official%29%20-%20Preli)
+
+<img src="CTF-Cover.png" alt="CTF Cover" width="100%">
 
 </div>
 
----
-
-<p> Hello, I am InferiorAK (THOR). Here are the Official Writeups of RUET CSE Fest CTF 2K27 on Challenges: </p>
+Hello, I am InferiorAK (THOR). Here are the official writeups for RUET CSE Fest CTF 2K27, covering every challenge solved in the preliminary round.
 
 - [**Misc**](#misc)
     - [**Pindrop Silence**](#pindrop-silence)
@@ -958,3 +957,21 @@ Can you piece together the evidence and uncover the exposed password?
     ```powershell
     RUETCTF{tumiamaramisobar}
     ```
+
+---
+
+## Connect with Me
+
+<div align="center">
+
+[![Github](https://img.shields.io/badge/Github-InferiorAK-181717?style=for-the-badge&logo=github)](https://github.com/InferiorAK)
+[![Facebook](https://img.shields.io/badge/Facebook-InferiorAK-1877F2?style=for-the-badge&logo=facebook)](https://www.facebook.com/InferiorAK)
+[![Messenger](https://img.shields.io/badge/Chat-Messenger-00B2FF?style=for-the-badge&logo=messenger)](https://m.me/InferiorAK)
+[![X](https://img.shields.io/badge/X-InferiorAK-000000?style=for-the-badge&logo=x)](https://www.twitter.com/InferiorAK)
+[![YouTube](https://img.shields.io/badge/YouTube-InferiorAK-FF0000?style=for-the-badge&logo=youtube)](https://youtube.com/@InferiorAK)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-InferiorAK-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/InferiorAK)
+[![Medium](https://img.shields.io/badge/Medium-InferiorAK-12100E?style=for-the-badge&logo=medium)](https://medium.com/@InferiorAK)
+[![Team Site](https://img.shields.io/badge/Team_Site-integratedhawkers.com-014aa3?style=for-the-badge&logo=googlechrome&logoColor=white)](https://integratedhawkers.com)
+[![Team LinkedIn](https://img.shields.io/badge/Team_LinkedIn-Integrated_Hawkers-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/company/integratedhawkers)
+
+</div>
