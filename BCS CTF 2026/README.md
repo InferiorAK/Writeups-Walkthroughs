@@ -1,8 +1,15 @@
-# BCS CTF 2026 - Writeup
+<div align="center">
 
-Here are my writeups on BCS CTF 2026 OSINT, Misc, Web and Forensics.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:4c1d95,100:7c3aed&height=180&section=header&text=BCS%20CTF%202026&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=OSINT%20%7C%20Misc%20%7C%20Crypto%20%7C%20Web%20%7C%20Forensics&descAlignY=60&descSize=16" alt="BCS CTF 2026" />
 
-[![Views](https://visitor-badge.laobi.icu/badge?page_id=Writeups-Walkthroughs/tree/main/BCS%20CTF%202026)](https://github.com/InferiorAK/Writeups-Walkthroughs/tree/main/BCS%20CTF%202026)
+Writeups on BCS CTF 2026 across OSINT, Misc, Crypto, Web and Forensics.
+
+[![Stars](https://img.shields.io/github/stars/InferiorAK/Writeups-Walkthroughs?style=for-the-badge&logo=github&label=Stars&color=7c3aed)](https://github.com/InferiorAK/Writeups-Walkthroughs)
+[![Forks](https://img.shields.io/github/forks/InferiorAK/Writeups-Walkthroughs?style=for-the-badge&logo=github&label=Forks&color=7c3aed)](https://github.com/InferiorAK/Writeups-Walkthroughs)
+[![Updated](https://img.shields.io/github/last-commit/InferiorAK/Writeups-Walkthroughs?style=for-the-badge&logo=git&label=Updated&color=7c3aed)](https://github.com/InferiorAK/Writeups-Walkthroughs)
+[![Visitors](https://visitor-badge.laobi.icu/badge?page_id=Writeups-Walkthroughs/tree/main/BCS%20CTF%202026)](https://github.com/InferiorAK/Writeups-Walkthroughs/tree/main/BCS%20CTF%202026)
+
+</div>
 
 ## Challenge Covered
 
@@ -818,12 +825,18 @@ Question 1: What was the Computer Hostname?**
 
 ---
 
-### My Links
+## Connect with Me
 
-- [**Team Site**](https://integratedhawkers.com)
-- [**Team LinkedIn**](https://linkedin.com/company/integratedhawkers)
-- [**GitHub**](https://github.com/InferiorAK)
-- [**Medium**](https://medium.com/@InferiorAK)
-- [**YouTube**](https://youtube.com/@InferiorAK)
-- [**Facebook**](https://facebook.com/InferiorAK)
-- [**Twitter**](https://twitter.com/InferiorAK)
+<div align="center">
+
+[![Github](https://img.shields.io/badge/Github-InferiorAK-181717?style=for-the-badge&logo=github)](https://github.com/InferiorAK)
+[![Facebook](https://img.shields.io/badge/Facebook-InferiorAK-1877F2?style=for-the-badge&logo=facebook)](https://www.facebook.com/InferiorAK)
+[![Messenger](https://img.shields.io/badge/Chat-Messenger-00B2FF?style=for-the-badge&logo=messenger)](https://m.me/InferiorAK)
+[![X](https://img.shields.io/badge/X-InferiorAK-000000?style=for-the-badge&logo=x)](https://www.twitter.com/InferiorAK)
+[![YouTube](https://img.shields.io/badge/YouTube-InferiorAK-FF0000?style=for-the-badge&logo=youtube)](https://youtube.com/@InferiorAK)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-InferiorAK-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/InferiorAK)
+[![Medium](https://img.shields.io/badge/Medium-InferiorAK-12100E?style=for-the-badge&logo=medium)](https://medium.com/@InferiorAK)
+[![Team Site](https://img.shields.io/badge/Team_Site-integratedhawkers.com-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white)](https://integratedhawkers.com)
+[![Team LinkedIn](https://img.shields.io/badge/Team_LinkedIn-Integrated_Hawkers-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/company/integratedhawkers)
+
+</div>
