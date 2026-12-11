@@ -19,6 +19,7 @@ Hello, I am InferiorAK (THOR). Here are the official writeups for RUET CSE Fest 
     - [**Pindrop Silence**](#pindrop-silence)
 - [**Forensics**](#forensics)
     - [**Forensic 00: First Footprint**](#forensic-00-first-footprint)
+    - [**Forensic 01: The Altered Account**](#forensic-01-the-altered-account)
     - [**Forensic 02: The Forgotten Answers**](#forensic-02-the-forgotten-answers)
     - [**Forensic 03: E-mail Bombing**](#forensic-03-e-mail-bombing)
     - [**Forensic 04: First Infiltration**](#forensic-04-first-infiltration)
